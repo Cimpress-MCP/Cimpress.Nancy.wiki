@@ -13,12 +13,14 @@ or check the 'prerelease' option on the NuGet GUI.
 Presuming you used a template, you should see two files generated for you, `Startup.cs` and `Program.cs`. Alternatively, you can follow the directions for hosting with the Nancy.Hosting.* packages, though this might not work for every framework (e.g. as of this writing there is not .Net Core compatible version of Nancy.Hosting.*).
 
 Make sure Program.cs implements the Configure method like so:
+
     public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
         {
             app.UseOwin(x => x.UseNancy());
         }
 
 Make sure Startup.cs implements the Main method like so:
+
     public static void Main(string[] args)
         {
             var host = new WebHostBuilder()
