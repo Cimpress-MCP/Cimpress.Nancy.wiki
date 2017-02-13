@@ -15,23 +15,22 @@ Presuming you used a template, you should see two files generated for you, `Star
 Make sure Program.cs implements the Configure method like so:
 
     public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
-        {
-            app.UseOwin(x => x.UseNancy());
-        }
+    {
+        app.UseOwin(x => x.UseNancy());
+    }
 
 Make sure Startup.cs implements the Main method like so:
 
     public static void Main(string[] args)
-        {
-            var host = new WebHostBuilder()
-                .UseKestrel()
-                .UseContentRoot(Directory.GetCurrentDirectory())
-                .UseIISIntegration()
-                .UseStartup<Startup>()
-                .Build();
-
-            host.Run();
-        }
+    {
+        var host = new WebHostBuilder()
+            .UseKestrel()
+            .UseContentRoot(Directory.GetCurrentDirectory())
+            .UseIISIntegration()
+            .UseStartup<Startup>()
+            .Build();
+         host.Run();
+    }
 
 ## Setup the Bootstrapper
 With the previous steps done, create a new `Bootstrapper.cs` class that inherits from `NancyServiceBootstrapper`. 
