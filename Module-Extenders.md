@@ -1,5 +1,5 @@
 IVersionModuleExtender is the interface used to add to the before and after pipelines of any module extending VersionModule.
-When a VersionModule class is instantiated, it will call the registered [[IComponentManager|IComponentManager]] to receive all of the IVersionModuleExtenders registered, (they will be automatically registered in any dll that directly references Nancy), and add two functions two the pipelines: one to be called before the module and the other to be called after the module.
+When a VersionModule class is instantiated, it will call the registered [[IComponentManager|IComponentManager]] to receive all of the IVersionModuleExtenders registered, (they will be automatically registered in any dll that directly references Nancy), and add two functions to the pipelines: one to be called before the module and the other to be called after the module.
 
 
     foreach (var extender in componentManager.GetModuleExtenders())
