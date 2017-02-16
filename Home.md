@@ -26,4 +26,4 @@ These are the current projects that we provide:
 
 * [[Cimpress.Nancy.Logging|Logging]]: Adds an IBootstrapperExtender that logs request, response, and error information. This currently uses a log4Net logging tool that publishes to SumoLogic, but this Logger can be replaced.
 * [[Cimpress.Nancy.Security|Security]]: Adds extenders that check authentication information on all requests, and provides basic authorization on modules extending VersionModule. By default this will use an 0Auth2 validator, test with Auth0, but this can be replaced.
-* [[Cimpress.Nancy.Swagger|Swagger]]: This adds Nancy.Swagger to your microservice, which enables you to describe all of the routes in your moduldes, and it provides a configurable endpoint to view your API Documentation.
+* [[Cimpress.Nancy.Swagger|Swagger]]: This adds Nancy.Swagger to your microservice, which enables you to describe all of the routes in your modules, and it provides a configurable endpoint to view your API Documentation.
