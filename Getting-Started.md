@@ -9,6 +9,10 @@ Once that's done, add Cimpress.Nancy as a dependency for your library/program. W
 
 or check the 'prerelease' option on the NuGet GUI.
 
+You will also want to create a direct reference to Nancy, (even if your package manager automatically handles the dependency when downloading our package). This will solve a dependency injection issue if you decide to implement one of our interfaces.
+
+    Install-Package Nancy -Pre
+
 ## Wire up Kestrel, Owin and Nancy
 Presuming you used a template, you should see two files generated for you, `Startup.cs` and `Program.cs`. Alternatively, you can follow the directions for hosting with the Nancy.Hosting.* packages, though this might not work for every framework (e.g. as of this writing there is not .Net Core compatible version of Nancy.Hosting.*).
 
