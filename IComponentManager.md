@@ -1,1 +1,1 @@
-To Be Completed
+`IComponentManager` has a simple job - return all the available BootstrapperExtenders and VersionModuleExtenders. By default it registers every interface implementation found in the assembly, but if you wish to be more specific with your dependency resolution then you can implement your own ComponentManager that registers just what you need.
