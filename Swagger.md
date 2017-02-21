@@ -1,5 +1,3 @@
-**Note:** As of 2/16/17, the Cimpress.Nancy.Swagger packaged has not yet been pushed to NuGet.
-
 [Swagger](http://swagger.io/) is a framework that allows you to document and test your APIs. With Cimpress.Nancy, we have created a project that will easily allow you to document you APIs and view them on a [Swagger-UI](http://swagger.io/swagger-ui/) page. This is thanks to another open source project: [Nancy.Swagger](https://github.com/yahehe/Nancy.Swagger).
 
 ## Set Up
